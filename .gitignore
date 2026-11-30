@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.env
+# inventories hold proxy endpoints
+ips*.json
+*.sessions.json
+*.lock

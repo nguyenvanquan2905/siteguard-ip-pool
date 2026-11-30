@@ -79,7 +79,8 @@ asyncio.run(main())
 
 ## Trạng thái và giới hạn
 
-Mức **nguyên mẫu**, chưa nên bật ở production:
+Mức **nguyên mẫu**, chưa nên bật ở production. Số đo đầy đủ: [docs/danh-gia-kha-thi.md](docs/danh-gia-kha-thi.md).
+
 
 - Chưa chứng minh hiệu quả trên site thật.
 - Nhận diện trang chặn trả HTTP 200: 12/24 trên bộ thử chưa từng thấy, báo nhầm 5/20 trang cố tình dễ nhầm, 0/28 trang thật.

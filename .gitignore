@@ -11,3 +11,6 @@ dist/
 ips*.json
 *.sessions.json
 *.lock
+# benchmark output: results hold machine details, real_pages other sites' content
+benchmarks/results/
+benchmarks/real_pages/
